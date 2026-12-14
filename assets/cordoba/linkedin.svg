@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="286" height="48" viewBox="0 0 286 48">
+<title>Contactame por LinkedIn</title>
+<path d="M9 1H277V5H281V9H285V39H281V43H277V47H9V43H5V39H1V9H5V5H9Z" fill="#28163a" stroke="#9465bf" stroke-width="2"/>
+<g shape-rendering="crispEdges">
+<path d="M16 13H34V16H37V28H34V31H25V34H22V37H19V31H16V28H13V16H16Z" fill="#cda7ff"/>
+<path d="M18 21h3v3h-3zM24 21h3v3h-3zM30 21h3v3h-3z" fill="#301545"/>
+<path d="M254 16h15v15h-3v-9h-3v3h-3v3h-3v3h-3v-3h3v-3h3v-3h3v-3h-9z" fill="#ffae66"/>
+</g>
+<text x="144" y="30" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#fff9ff">Contactame por LinkedIn</text>
+</svg>

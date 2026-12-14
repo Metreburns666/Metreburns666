@@ -1,8 +1,10 @@
 ![Lucas Metrebian · Python Backend Developer](assets/cordoba/banner.png)
 
-Soy **técnico en Desarrollo de Software** de Córdoba, Argentina. Desarrollo APIs con Python y Django. Trabajé con dos comercios en sistemas de inventario, facturación y venta online.
+Soy **Técnico en Desarrollo de Software** de Córdoba, Argentina, especializado en desarrollo backend con **Python y Django**.
 
-[Contactame por LinkedIn](https://www.linkedin.com/in/lucas-metrebian-softwaredeveloper/)
+Tengo experiencia desarrollando APIs REST y soluciones comerciales para la gestión de inventarios, facturación y comercio electrónico. También me encargo del diseño de bases de datos, la configuración de servidores Linux y el despliegue de aplicaciones en producción.
+
+[![Contactame por LinkedIn](assets/cordoba/linkedin.svg)](https://www.linkedin.com/in/lucas-metrebian-softwaredeveloper/)
 
 ## Proyectos para clientes
 
@@ -10,32 +12,41 @@ Soy **técnico en Desarrollo de Software** de Córdoba, Argentina. Desarrollo AP
   <img src="assets/cordoba/dos-soles.png" width="44%" alt="Dos Soles · Inventario y facturación">
   <img src="assets/cordoba/reina.png" width="44%" alt="Qué Quiere la Reina · E-commerce">
 </p>
+<!-- proyectos-pixel-v1 -->
+<p align="center">
+  <img src="./assets/proyectos-pixel.svg" width="88%" alt="Dos Soles. Desarrollé el backend para controlar las existencias y registrar la facturación del comercio. Qué Quiere la Reina. Desarrollé el backend del catálogo para gestionar productos y convertir cada selección en un pedido por WhatsApp. En ambos proyectos gestioné las bases de datos, configuré el servidor web, desplegué las aplicaciones en producción y me encargué del mantenimiento.">
+</p>
 
-### Dos Soles
+## Tecnologías y herramientas
 
-Desarrollé el backend para controlar el stock y registrar la facturación del comercio. También configuré el servidor virtual (VPS) y desplegué la aplicación en Linux.
-
-### Qué Quiere la Reina
-
-Desarrollé el backend del catálogo de indumentaria. Implementé la gestión de productos y el flujo que convierte la selección del cliente en un pedido personalizado por WhatsApp.
-
-## Tecnologías
-
-| Área | Herramientas |
-| --- | --- |
-| Backend | Python, Django, Django REST Framework |
-| Bases de datos | SQL, PostgreSQL, MySQL |
-| Despliegue | Linux, Ubuntu, Nginx, Gunicorn, Supervisor |
-| Desarrollo y automatización | Git, GitHub, Bash |
-
-Actualmente profundizo en FastAPI, AWS y Python avanzado.
+<p align="center">
+  <img src="assets/cordoba/stack/backend.svg" width="316" alt="Backend y APIs — Python · Django · Django REST Framework">
+  <img src="assets/cordoba/stack/datos.svg" width="316" alt="Bases de datos — SQL · PostgreSQL · MySQL">
+  <img src="assets/cordoba/stack/servidores.svg" width="316" alt="Servidores y despliegue — Linux · Ubuntu · Nginx · Gunicorn · Supervisor">
+  <img src="assets/cordoba/stack/terminal.svg" width="316" alt="Terminal y versiones — Git · GitHub · Bash · Warp">
+  <img src="assets/cordoba/stack/entorno.svg" width="316" alt="Entorno de desarrollo — Visual Studio Code · Windows 11 · WSL">
+  <img src="assets/cordoba/stack/estudio.svg" width="316" alt="En formación — FastAPI · AWS · Python avanzado">
+</p>
 
 ## Formación y práctica
 
-Estos repositorios reúnen mis apuntes y ejercicios de los cursos de MoureDev.
+Los cursos con flecha enlazan a mis apuntes y prácticas de MoureDev.
 
-- [Python desde cero · Finalizado](https://github.com/Metreburns666/Python_Nivel_Zero)
-- [Python intermedio · Finalizado](https://github.com/Metreburns666/Python_Nivel_Intermedio)
-- [SQL y bases de datos · Finalizado](https://github.com/Metreburns666/Curso_SQL_desde_cero)
-- [Bash y Shell · Finalizado](https://github.com/Metreburns666/Bash_Shell_MoureDev)
-- [Git y GitHub · En curso](https://github.com/Metreburns666/Git_GitHub_MoureDev)
+<p align="center">
+  <a href="https://github.com/Metreburns666/Python_Nivel_Zero"><img src="assets/cordoba/cursos/Python_Nivel_Zero.svg" width="608" alt="Python desde cero — Fundamentos y ejercicios · Finalizado"></a><br>
+  <img src="assets/cordoba/cursos/Python_Nivel_Intermedio.svg" width="608" alt="Python intermedio — Curso de MoureDev · Finalizado"><br>
+  <a href="https://github.com/Metreburns666/Curso_SQL_desde_cero"><img src="assets/cordoba/cursos/Curso_SQL_desde_cero.svg" width="608" alt="SQL y bases de datos — MySQL · Consultas y diagramas · Finalizado"></a><br>
+  <a href="https://github.com/Metreburns666/Bash_Shell_MoureDev"><img src="assets/cordoba/cursos/Bash_Shell_MoureDev.svg" width="608" alt="Bash y Shell — 30 scripts · Automatización con cron · Finalizado"></a><br>
+  <a href="https://github.com/Metreburns666/Git_GitHub_MoureDev"><img src="assets/cordoba/cursos/Git_GitHub_MoureDev.svg" width="608" alt="Git y GitHub — Apuntes sobre ramas y conflictos · En curso"></a>
+</p>
+
+## Certificados de finalización
+
+MoureDev Campus · 2026
+
+<p align="center">
+  <img src="assets/cordoba/medallas/python.svg" width="148" alt="Python desde cero · 16 nov 2026">
+  <img src="assets/cordoba/medallas/intermedio.svg" width="148" alt="Python intermedio · 17 nov 2026">
+  <img src="assets/cordoba/medallas/sql.svg" width="148" alt="SQL y bases de datos · 24 nov 2026">
+  <img src="assets/cordoba/medallas/bash.svg" width="148" alt="Bash y Shell Terminal · 9 dic 2026">
+</p>
