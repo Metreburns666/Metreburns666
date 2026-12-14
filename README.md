@@ -42,11 +42,11 @@ Los cursos con flecha enlazan a mis apuntes y prácticas de MoureDev.
 
 ## Certificados de finalización
 
-MoureDev Campus · 2026
+MoureDev Campus · 2026 · Seleccioná una medalla para abrir el certificado en PDF.
 
 <p align="center">
-  <img src="assets/cordoba/medallas/python.svg" width="148" alt="Python desde cero · 16 nov 2026">
-  <img src="assets/cordoba/medallas/intermedio.svg" width="148" alt="Python intermedio · 17 nov 2026">
-  <img src="assets/cordoba/medallas/sql.svg" width="148" alt="SQL y bases de datos · 24 nov 2026">
-  <img src="assets/cordoba/medallas/bash.svg" width="148" alt="Bash y Shell Terminal · 9 dic 2026">
+  <a href="certificados/python-desde-cero.pdf"><img src="assets/cordoba/medallas/python.svg" width="148" alt="Python desde cero · 16 nov 2026"></a>
+  <a href="certificados/python-intermedio.pdf"><img src="assets/cordoba/medallas/intermedio.svg" width="148" alt="Python intermedio · 17 nov 2026"></a>
+  <a href="certificados/sql-bases-de-datos.pdf"><img src="assets/cordoba/medallas/sql.svg" width="148" alt="SQL y bases de datos · 24 nov 2026"></a>
+  <a href="certificados/bash-shell.pdf"><img src="assets/cordoba/medallas/bash.svg" width="148" alt="Bash y Shell Terminal · 9 dic 2026"></a>
 </p>
