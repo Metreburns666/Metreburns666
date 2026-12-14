@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+<rect width="1200" height="340" rx="16" fill="#091728"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#f5faff"><path d="M810 251l157 -65 157 65 -157 65Z" stroke="#6de5ff" fill="none" stroke-width="3"/>
+<path d="M810 230l157 -65 157 65 -157 65Z" stroke="#3383f3" fill="none" stroke-width="3"/>
+<path d="M810 209l157 -65 157 65 -157 65Z" stroke="#3383f3" fill="none" stroke-width="3"/>
+<path d="M810 188l157 -65 157 65 -157 65Z" stroke="#3383f3" fill="none" stroke-width="3"/>
+<path d="M810 167l157 -65 157 65 -157 65Z" stroke="#3383f3" fill="none" stroke-width="3"/>
+<path d="M810 146l157 -65 157 65 -157 65Z" stroke="#3383f3" fill="none" stroke-width="3"/>
+<path d="M810 125l157 -65 157 65 -157 65Z" stroke="#3383f3" fill="none" stroke-width="3"/>
+<path d="M810 104l157 -65 157 65 -157 65Z" stroke="#3383f3" fill="none" stroke-width="3"/>
+<path d="M810 83l157 -65 157 65 -157 65Z" stroke="#6de5ff" fill="#164994" stroke-width="3"/>
+<path d="M915 65v33h27 M956 98V65l20 19 20-19v33" transform="translate(12 0)" stroke="white" stroke-width="8" fill="none"/>
+<text x="55" y="78" font-size="24" fill="#70e5ff" font-family="monospace">~/Metreburns666</text>
+<text x="50" y="171" font-size="72" font-weight="bold">Lucas Metrebian</text>
+<text x="54" y="231" font-size="37" fill="#a9ccff">Python Backend Developer</text>
+<path d="M55 284h112" stroke="#6de5ff" stroke-width="6"/></g></svg>

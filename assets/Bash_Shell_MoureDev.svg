@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="114" viewBox="0 0 900 114">
+<rect width="900" height="114" rx="16" fill="#091728"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#f5faff"><rect x="18" y="17" width="90" height="80" rx="12" fill="#19304b"/>
+<text x="63" y="68" text-anchor="middle" font-family="monospace" font-size="32" fill="#96edac" font-weight="bold">$_</text>
+<text x="137" y="69" font-size="35" font-weight="bold">Bash y Shell</text>
+<text x="690" y="65" font-size="21" fill="#96edac">Finalizado</text>
+<path d="M830 71l28-28m-24 0h24v24" stroke="#96edac" stroke-width="4" fill="none"/></g></svg>
