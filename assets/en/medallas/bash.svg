@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="148" viewBox="0 0 148 148">
+<title>Bash and the command line · 9 Dec 2026</title>
+<rect width="148" height="148" rx="9" fill="#1d122a"/>
+<g shape-rendering="crispEdges">
+<path fill="#458b56" d="M56 50h36v24l-9-5-9 5-9-5-9 5z"/>
+<path fill="#b3e986" d="M61 55h4v12h-4zM83 55h4v12h-4z"/>
+<path fill="#458b56" d="M62 14h24v5h8v8h6v26h-6v8h-8v5H62v-5h-8v-8h-6V27h6v-8h8z"/>
+<path fill="#b3e986" d="M62 14h24v5h8v8h6v20h-6v8h-8v5H62v-5h-8v-8h-6V27h6v-8h8z"/>
+<path fill="#fffcf0" d="M62 14h18v4H62zM54 19h8v5h-8zM48 27h5v12h-5z"/>
+<path fill="#261837" d="M64 23h20v5h6v22h-6v5H64v-5h-6V28h6z"/>
+<g fill="#b3e986"><path d="M64 33h5v4h4v6h-4v4h-5v-5h4v-4h-4zM74 44h9v4h-9z"/></g></g>
+<g text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#fff6ff">
+<text x="74" y="94">Bash and Shell</text><text x="74" y="112">Terminal</text>
+<text x="74" y="135" font-weight="normal" font-size="14" fill="#b3e986">9 Dec 2026</text></g></svg>

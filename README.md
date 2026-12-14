@@ -1,3 +1,8 @@
+<p align="left">
+  <img src="assets/idiomas/es-activo.svg" width="116" alt="Español">
+  <a href="README_EN.md"><img src="assets/idiomas/en.svg" width="116" alt="English"></a>
+</p>
+
 ![Lucas Metrebian · Python Backend Developer](assets/cordoba/banner.png)
 
 Soy **Técnico en Desarrollo de Software** de Córdoba, Argentina, especializado en desarrollo backend con **Python y Django**.
@@ -16,6 +21,23 @@ Tengo experiencia desarrollando APIs REST y soluciones comerciales para la gesti
 <p align="center">
   <img src="./assets/proyectos-pixel.svg" width="88%" alt="Dos Soles. Desarrollé el backend para controlar las existencias y registrar la facturación del comercio. Qué Quiere la Reina. Desarrollé el backend del catálogo para gestionar productos y convertir cada selección en un pedido por WhatsApp. En ambos proyectos gestioné las bases de datos, configuré el servidor web, desplegué las aplicaciones en producción y me encargué del mantenimiento.">
 </p>
+
+<details>
+<summary><picture><img src="assets/detalles/es-menu.svg" width="214" alt="Detalles técnicos"></picture></summary>
+
+<p><img src="assets/detalles/es-dos-soles.svg" width="328" alt="Dos Soles · Inventario y facturación"></p>
+
+Desarrollé el backend para registrar facturas y controlar el stock por **sucursal, talle y color**. El personal podía actualizar las cantidades sin modificar los precios ni los datos del producto.
+
+<p><img src="assets/detalles/es-reina.svg" width="328" alt="Qué Quiere la Reina · Comercio electrónico"></p>
+
+Diseñé la API del catálogo para que cada **combinación de talle y color** tuviera su propio precio y stock. Los clientes podían enviar su selección al comercio como pedido por WhatsApp.
+
+<p><img src="assets/detalles/es-deploy.svg" width="328" alt="Infraestructura y despliegue · Ambos proyectos"></p>
+
+Configuré el entorno de producción en **VPS Linux** con Nginx, Gunicorn y Supervisor. Administré las bases de datos PostgreSQL y me encargué del despliegue y mantenimiento de ambas aplicaciones.
+
+</details>
 
 ## Tecnologías y herramientas
 

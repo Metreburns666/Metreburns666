@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="148" viewBox="0 0 148 148">
+<title>Python basics · 16 Nov 2026</title>
+<rect width="148" height="148" rx="9" fill="#1d122a"/>
+<g shape-rendering="crispEdges">
+<path fill="#305baf" d="M56 50h36v24l-9-5-9 5-9-5-9 5z"/>
+<path fill="#75cfff" d="M61 55h4v12h-4zM83 55h4v12h-4z"/>
+<path fill="#305baf" d="M62 14h24v5h8v8h6v26h-6v8h-8v5H62v-5h-8v-8h-6V27h6v-8h8z"/>
+<path fill="#75cfff" d="M62 14h24v5h8v8h6v20h-6v8h-8v5H62v-5h-8v-8h-6V27h6v-8h8z"/>
+<path fill="#fffcf0" d="M62 14h18v4H62zM54 19h8v5h-8zM48 27h5v12h-5z"/>
+<path fill="#261837" d="M64 23h20v5h6v22h-6v5H64v-5h-6V28h6z"/>
+<g fill="#75cfff"><path d="M66 37h5v-5h5v5h5v5h-5v5h-5v-5h-5z"/></g></g>
+<g text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#fff6ff">
+<text x="74" y="94">Python</text><text x="74" y="112">basics</text>
+<text x="74" y="135" font-weight="normal" font-size="14" fill="#75cfff">16 Nov 2026</text></g></svg>
