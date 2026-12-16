@@ -57,7 +57,7 @@ Follow the arrows to explore my course notes and exercises in Spanish.
   <img src="assets/en/cursos/Python_Nivel_Intermedio.svg" width="608" alt="Intermediate Python — MoureDev course · Completed"><br>
   <a href="https://github.com/Metreburns666/Curso_SQL_desde_cero"><img src="assets/en/cursos/Curso_SQL_desde_cero.svg" width="608" alt="SQL and databases — MySQL · Queries and diagrams · Completed"></a><br>
   <a href="https://github.com/Metreburns666/Bash_Shell_MoureDev"><img src="assets/en/cursos/Bash_Shell_MoureDev.svg" width="608" alt="Bash and Shell — 30 scripts · Automation with cron · Completed"></a><br>
-  <a href="https://github.com/Metreburns666/Git_GitHub_MoureDev"><img src="assets/en/cursos/Git_GitHub_MoureDev.svg" width="608" alt="Git and GitHub — Branching and merge conflicts · In progress"></a>
+  <a href="https://github.com/Metreburns666/Git_GitHub_MoureDev"><img src="assets/en/cursos/Git_GitHub_MoureDev.svg" width="608" alt="Git and GitHub — 64 lessons · GitHub Actions · Completed"></a>
 </p>
 
 ## Certificates of completion
@@ -69,4 +69,5 @@ MoureDev Campus · 2026 · Select a badge to open the original certificate in Sp
   <a href="certificados/python-intermedio.pdf"><img src="assets/en/medallas/intermedio.svg" width="148" alt="Intermediate Python · 17 Nov 2026"></a>
   <a href="certificados/sql-bases-de-datos.pdf"><img src="assets/en/medallas/sql.svg" width="148" alt="SQL and databases · 24 Nov 2026"></a>
   <a href="certificados/bash-shell.pdf"><img src="assets/en/medallas/bash.svg" width="148" alt="Bash and the command line · 9 Dec 2026"></a>
+  <a href="https://github.com/Metreburns666/Git_GitHub_MoureDev/blob/main/Certificado/Certificado_Git_GitHub_MoureDev.pdf"><img src="assets/en/medallas/git.svg" width="148" alt="Git and GitHub · 16 Dec 2026"></a>
 </p>
