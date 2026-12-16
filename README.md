@@ -59,7 +59,7 @@ Los cursos con flecha enlazan a mis apuntes y prácticas de MoureDev.
   <img src="assets/cordoba/cursos/Python_Nivel_Intermedio.svg" width="608" alt="Python intermedio — Curso de MoureDev · Finalizado"><br>
   <a href="https://github.com/Metreburns666/Curso_SQL_desde_cero"><img src="assets/cordoba/cursos/Curso_SQL_desde_cero.svg" width="608" alt="SQL y bases de datos — MySQL · Consultas y diagramas · Finalizado"></a><br>
   <a href="https://github.com/Metreburns666/Bash_Shell_MoureDev"><img src="assets/cordoba/cursos/Bash_Shell_MoureDev.svg" width="608" alt="Bash y Shell — 30 scripts · Automatización con cron · Finalizado"></a><br>
-  <a href="https://github.com/Metreburns666/Git_GitHub_MoureDev"><img src="assets/cordoba/cursos/Git_GitHub_MoureDev.svg" width="608" alt="Git y GitHub — Apuntes sobre ramas y conflictos · En curso"></a>
+  <a href="https://github.com/Metreburns666/Git_GitHub_MoureDev"><img src="assets/cordoba/cursos/Git_GitHub_MoureDev.svg" width="608" alt="Git y GitHub — 64 clases · GitHub Actions · Finalizado"></a>
 </p>
 
 ## Certificados de finalización
@@ -71,4 +71,5 @@ MoureDev Campus · 2026 · Seleccioná una medalla para abrir el certificado en 
   <a href="certificados/python-intermedio.pdf"><img src="assets/cordoba/medallas/intermedio.svg" width="148" alt="Python intermedio · 17 nov 2026"></a>
   <a href="certificados/sql-bases-de-datos.pdf"><img src="assets/cordoba/medallas/sql.svg" width="148" alt="SQL y bases de datos · 24 nov 2026"></a>
   <a href="certificados/bash-shell.pdf"><img src="assets/cordoba/medallas/bash.svg" width="148" alt="Bash y Shell Terminal · 9 dic 2026"></a>
+  <a href="https://github.com/Metreburns666/Git_GitHub_MoureDev/blob/main/Certificado/Certificado_Git_GitHub_MoureDev.pdf"><img src="assets/cordoba/medallas/git.svg" width="148" alt="Git y GitHub · 16 dic 2026"></a>
 </p>
