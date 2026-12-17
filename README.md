@@ -47,12 +47,10 @@ Configuré el entorno de producción en **VPS Linux** con Nginx, Gunicorn y Supe
   <img src="assets/cordoba/stack/servidores.svg" width="316" alt="Servidores y despliegue — Linux · Ubuntu · Nginx · Gunicorn · Supervisor">
   <img src="assets/cordoba/stack/terminal.svg" width="316" alt="Terminal y versiones — Git · GitHub · Bash · Warp">
   <img src="assets/cordoba/stack/entorno.svg" width="316" alt="Entorno de desarrollo — Visual Studio Code · Windows 11 · WSL">
-  <img src="assets/cordoba/stack/estudio.svg" width="316" alt="En formación — FastAPI · AWS · Python avanzado">
+  <img src="assets/cordoba/stack/estudio.svg" width="316" alt="En formación — FastAPI · AWS · Python avanzado · Lógica de programación">
 </p>
 
 ## Formación y práctica
-
-Actualmente curso [Lógica de Programación de MoureDev](https://github.com/Metreburns666/Logica_Programacion_MoureDev) y uso Python para resolver los ejercicios.
 
 Los cursos con flecha enlazan a mis apuntes y prácticas de MoureDev.
 
@@ -61,7 +59,8 @@ Los cursos con flecha enlazan a mis apuntes y prácticas de MoureDev.
   <img src="assets/cordoba/cursos/Python_Nivel_Intermedio.svg" width="608" alt="Python intermedio — Curso de MoureDev · Finalizado"><br>
   <a href="https://github.com/Metreburns666/Curso_SQL_desde_cero"><img src="assets/cordoba/cursos/Curso_SQL_desde_cero.svg" width="608" alt="SQL y bases de datos — MySQL · Consultas y diagramas · Finalizado"></a><br>
   <a href="https://github.com/Metreburns666/Bash_Shell_MoureDev"><img src="assets/cordoba/cursos/Bash_Shell_MoureDev.svg" width="608" alt="Bash y Shell — 30 scripts · Automatización con cron · Finalizado"></a><br>
-  <a href="https://github.com/Metreburns666/Git_GitHub_MoureDev"><img src="assets/cordoba/cursos/Git_GitHub_MoureDev.svg" width="608" alt="Git y GitHub — 64 clases · GitHub Actions · Finalizado"></a>
+  <a href="https://github.com/Metreburns666/Git_GitHub_MoureDev"><img src="assets/cordoba/cursos/Git_GitHub_MoureDev.svg" width="608" alt="Git y GitHub — 64 clases · GitHub Actions · Finalizado"></a><br>
+  <a href="https://github.com/Metreburns666/Logica_Programacion_MoureDev"><img src="assets/cordoba/cursos/Logica_Programacion_MoureDev.svg" width="608" alt="Lógica de programación — Resolución de problemas con Python · En curso"></a>
 </p>
 
 ## Certificados de finalización

@@ -45,12 +45,10 @@ I configured the **Linux VPS** with Nginx, Gunicorn and Supervisor. I managed th
   <img src="assets/en/stack/servidores.svg" width="316" alt="Servers and deployment — Linux · Ubuntu · Nginx · Gunicorn · Supervisor">
   <img src="assets/en/stack/terminal.svg" width="316" alt="Shell and version control — Git · GitHub · Bash · Warp">
   <img src="assets/en/stack/entorno.svg" width="316" alt="Development tools — Visual Studio Code · Windows 11 · WSL">
-  <img src="assets/en/stack/estudio.svg" width="316" alt="Currently learning — FastAPI · AWS · Advanced Python">
+  <img src="assets/en/stack/estudio.svg" width="316" alt="Currently learning — FastAPI · AWS · Advanced Python · Programming Logic">
 </p>
 
 ## Courses and practice
-
-I'm currently taking [MoureDev’s Programming Logic course](https://github.com/Metreburns666/Logica_Programacion_MoureDev) and using Python for the exercises.
 
 Follow the arrows to explore my course notes and exercises in Spanish.
 
@@ -59,7 +57,8 @@ Follow the arrows to explore my course notes and exercises in Spanish.
   <img src="assets/en/cursos/Python_Nivel_Intermedio.svg" width="608" alt="Intermediate Python — MoureDev course · Completed"><br>
   <a href="https://github.com/Metreburns666/Curso_SQL_desde_cero"><img src="assets/en/cursos/Curso_SQL_desde_cero.svg" width="608" alt="SQL and databases — MySQL · Queries and diagrams · Completed"></a><br>
   <a href="https://github.com/Metreburns666/Bash_Shell_MoureDev"><img src="assets/en/cursos/Bash_Shell_MoureDev.svg" width="608" alt="Bash and Shell — 30 scripts · Automation with cron · Completed"></a><br>
-  <a href="https://github.com/Metreburns666/Git_GitHub_MoureDev"><img src="assets/en/cursos/Git_GitHub_MoureDev.svg" width="608" alt="Git and GitHub — 64 lessons · GitHub Actions · Completed"></a>
+  <a href="https://github.com/Metreburns666/Git_GitHub_MoureDev"><img src="assets/en/cursos/Git_GitHub_MoureDev.svg" width="608" alt="Git and GitHub — 64 lessons · GitHub Actions · Completed"></a><br>
+  <a href="https://github.com/Metreburns666/Logica_Programacion_MoureDev"><img src="assets/en/cursos/Logica_Programacion_MoureDev.svg" width="608" alt="Programming Logic — Problem solving with Python · In progress"></a>
 </p>
 
 ## Certificates of completion

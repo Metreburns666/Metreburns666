@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="608" height="76" viewBox="0 0 608 76">
+<title>Lógica de programación — Resolución de problemas con Python · En curso</title>
+<path fill="#1e122c" stroke="#57366e" stroke-width="2" d="M9 1H599V5H603V9H607V67H603V71H599V75H9V71H5V67H1V9H5V5H9Z"/>
+<g shape-rendering="crispEdges" fill="#d8a5ff" transform="translate(18 14) scale(4)">
+<path d="M4 0h4v1h2v2h1v4h-1v1H9v1H3V8H2V7H1V3h1V1h2Z"/>
+<path fill="#492968" d="M4 1h4v1h1v1h1v4H9v1H3V7H2V3h1V2h1Z"/>
+<path fill="#fff1b6" d="M3 4h1v1h1V4h2v1h1V4h1v2H7v2H5V6H3Z"/>
+<path d="M4 9h4v1H4Zm1 2h2v1H5Z"/></g><g font-family="Arial, sans-serif">
+<text x="85" y="32" font-weight="bold" font-size="21" fill="#fff9fb">Lógica de programación</text>
+<text x="85" y="56" font-size="17" fill="#dfcfea">Resolución de problemas con Python</text>
+<text x="541" y="44" text-anchor="end" font-size="18" fill="#d8a5ff">En curso</text>
+</g><path d="M568 40l15-15m-13 0h13v13" stroke="#d8a5ff" stroke-width="3" fill="none"/></svg>
