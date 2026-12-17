@@ -52,6 +52,8 @@ Configuré el entorno de producción en **VPS Linux** con Nginx, Gunicorn y Supe
 
 ## Formación y práctica
 
+Actualmente curso [Lógica de Programación de MoureDev](https://github.com/Metreburns666/Logica_Programacion_MoureDev) y uso Python para resolver los ejercicios.
+
 Los cursos con flecha enlazan a mis apuntes y prácticas de MoureDev.
 
 <p align="center">
