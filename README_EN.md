@@ -50,6 +50,8 @@ I configured the **Linux VPS** with Nginx, Gunicorn and Supervisor. I managed th
 
 ## Courses and practice
 
+I'm currently taking [MoureDev’s Programming Logic course](https://github.com/Metreburns666/Logica_Programacion_MoureDev) and using Python for the exercises.
+
 Follow the arrows to explore my course notes and exercises in Spanish.
 
 <p align="center">
